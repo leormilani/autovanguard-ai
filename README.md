@@ -2,9 +2,7 @@
 
 > Aplicação web de mobilidade executiva guiada por IA, com catálogo de frota exclusiva, consultor inteligente, simulador de rota e gestão de reservas.
 
-![Preview do AutoVanguard AI](./docs/preview.png)
-
-> Dica: salve um print da tela principal em `docs/preview.png` dentro da pasta do repositório para o preview aparecer no GitHub.
+🔗 **[Acesse a demonstração ao vivo na Vercel](https://autovanguard-ai-1oft.vercel.app/)**
 
 ---
 
@@ -12,7 +10,7 @@
 
 O **AutoVanguard AI** é uma aplicação web desenvolvida para apresentar e operar uma proposta de locadora executiva (elétricos de alta performance, SUVs blindados e sedans executivos), combinando navegação por frota com apoio de IA para escolha de veículos e planejamento de viagens.
 
-O foco do desenvolvimento foi estruturar uma interface moderna com React 19 e Vite, mantendo organização de componentes, clareza nos fluxos principais e boa experiência de uso local.
+O foco do desenvolvimento foi estruturar uma interface moderna com React 19 e Vite, mantendo organização de componentes, clareza nos fluxos principais e boa experiência de uso local e em produção.
 
 ### ✨ Funcionalidades Principais
 
@@ -33,7 +31,7 @@ Este projeto foi construído com as seguintes ferramentas e tecnologias:
 - *Front-end:* React (`19.3.1`), React DOM (`19.3.1`), `lucide-react` (`1.72.0`)
 - *Build e Dev Server:* Vite (`8.3.6` / `@vitejs/plugin-react` `6.1.2`)
 - *Qualidade de Código:* Oxlint (`1.90.0`)
-- *Versionamento:* Git e GitHub
+- *Versionamento e Deploy:* Git, GitHub e Vercel
 - *Ferramentas de Desenvolvimento:* VS Code
 
 ---
